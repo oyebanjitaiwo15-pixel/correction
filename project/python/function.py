@@ -9,7 +9,7 @@ class timer(threading.Thread): #The timer class is derived from the class thread
 
     def run(self): #Overwrite run() method, put what you want the thread do here
         while not self.thread_stop:
-            print 'Thread Object(%d), Time:%s/n' %(self.thread_num, time.ctime())
+            print( 'Thread Object(%d), Time:%s/n' %(self.thread_num, time.ctime()))
             time.sleep(self.interval)
     def stop(self):
         self.thread_stop = True
